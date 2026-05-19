@@ -1,2 +1,4 @@
 Branch testing
 Change in master branch
+line in working directory
+another change not staged
